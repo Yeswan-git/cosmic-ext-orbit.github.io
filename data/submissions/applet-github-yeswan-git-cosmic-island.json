@@ -3,6 +3,6 @@
   "name": "Cosmic Dynamic Island",
   "description": "An Iphone dynamic Island like interface for cosmic DE written purely in Rust.",
   "repo": "https://github.com/Yeswan-git/Cosmic-Island",
-  "icon": "https://github.com/Yeswan-git/Cosmic-Island/blob/main/assets/logo.webp",
+  "icon": "https://github.com/Yeswan-git/Cosmic-Island/blob/main/assets/icon.svg,
   "developer": "Yeswan S"
 }
